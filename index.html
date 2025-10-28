@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Clone - Day 24</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header/Navigation -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fab fa-instagram"></i>
+                    <span>Instagram</span>
+                </div>
+                
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search">
+                </div>
+                
+                <div class="header-icons">
+                    <button class="icon-btn">
+                        <i class="far fa-compass"></i>
+                    </button>
+                    <button class="icon-btn">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <button class="icon-btn">
+                        <i class="far fa-user"></i>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Stories Section -->
+            <section class="stories-section">
+                <div class="stories-container">
+                    <div class="story-item add-story">
+                        <div class="story-avatar">
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <span class="story-username">Your Story</span>
+                    </div>
+                    
+                    <div class="story-item">
+                        <div class="story-avatar">
+                            <img src="https://i.pravatar.cc/150?img=1" alt="Sarah" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="avatar-fallback" style="background: #ff6b6b; color: white; display: none; align-items: center; justify-content: center; font-weight: bold;">SJ</div>
+                        </div>
+                        <span class="story-username">sarah_j</span>
+                    </div>
+                    
+                    <div class="story-item">
+                        <div class="story-avatar">
+                            <img src="https://i.pravatar.cc/150?img=2" alt="Mike" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="avatar-fallback" style="background: #4ecdc4; color: white; display: none; align-items: center; justify-content: center; font-weight: bold;">MD</div>
+                        </div>
+                        <span class="story-username">mike_design</span>
+                    </div>
+                    
+                    <div class="story-item">
+                        <div class="story-avatar">
+                            <img src="https://i.pravatar.cc/150?img=3" alt="Lisa" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="avatar-fallback" style="background: #45b7d1; color: white; display: none; align-items: center; justify-content: center; font-weight: bold;">LP</div>
+                        </div>
+                        <span class="story-username">lisa_photo</span>
+                    </div>
+                    
+                    <div class="story-item">
+                        <div class="story-avatar">
+                            <img src="https://i.pravatar.cc/150?img=4" alt="John" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="avatar-fallback" style="background: #96ceb4; color: white; display: none; align-items: center; justify-content: center; font-weight: bold;">JT</div>
+                        </div>
+                        <span class="story-username">john_travel</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Feed Section -->
+            <section class="feed-section">
+                <!-- Post 1 -->
+                <article class="post">
+                    <div class="post-header">
+                        <div class="user-info">
+                            <img src="https://i.pravatar.cc/150?img=1" alt="Sarah" class="user-avatar" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="avatar-fallback" style="background: #ff6b6b; color: white; display: none; align-items: center; justify-content: center; font-weight: bold; font-size: 12px;">SJ</div>
+                            <div class="user-details">
+                                <span class="username">sarah_j</span>
+                                <span class="location">New York, NY</span>
+                            </div>
+                        </div>
+                        <button class="more-btn">
+                            <i class="fas fa-ellipsis-h"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="post-image">
+                        <img src="https://picsum.photos/600/600?random=1" alt="Sunset View" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="post-fallback" style="background: linear-gradient(135deg, #ff6b6b, #ffa500); color: white; display: none; align-items: center; justify-content: center; font-size: 24px; font-weight: bold;">🌅 Sunset View</div>
+                    </div>
+                    
+                    <div class="post-actions">
+                        <div class="action-buttons">
+                            <button class="action-btn like-btn">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="action-btn">
+                                <i class="far fa-comment"></i>
+                            </button>
+                            <button class="action-btn">
+                                <i class="far fa-paper-plane"></i>
+                            </button>
+                        </div>
+                        <button class="action-btn bookmark-btn">
+                            <i class="far fa-bookmark"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="post-content">
+                        <div class="likes">
+                            <span class="likes-count">1,234 likes</span>
+                        </div>
+                        
+                        <div class="caption">
+                            <span class="username">sarah_j</span>
+                            <span class="caption-text">Beautiful sunset from my rooftop! 🌅 #sunset #newyork #photography</span>
+                        </div>
+                        
+                        <div class="comments">
+                            <button class="view-comments">View all 23 comments</button>
+                            <div class="comment">
+                                <span class="username">mike_design</span>
+                                <span class="comment-text">Amazing shot! 📸</span>
+                            </div>
+                            <div class="comment">
+                                <span class="username">lisa_photo</span>
+                                <span class="comment-text">Love the colors! 😍</span>
+                            </div>
+                        </div>
+                        
+                        <div class="post-time">
+                            <span>2 HOURS AGO</span>
+                        </div>
+                    </div>
+                    
+                    <div class="add-comment">
+                        <input type="text" placeholder="Add a comment...">
+                        <button class="post-btn">Post</button>
+                    </div>
+                </article>
+
+                <!-- Post 2 -->
+                <article class="post">
+                    <div class="post-header">
+                        <div class="user-info">
+                            <img src="https://i.pravatar.cc/150?img=2" alt="Mike" class="user-avatar" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="avatar-fallback" style="background: #4ecdc4; color: white; display: none; align-items: center; justify-content: center; font-weight: bold; font-size: 12px;">MD</div>
+                            <div class="user-details">
+                                <span class="username">mike_design</span>
+                                <span class="location">San Francisco, CA</span>
+                            </div>
+                        </div>
+                        <button class="more-btn">
+                            <i class="fas fa-ellipsis-h"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="post-image">
+                        <img src="https://picsum.photos/600/600?random=2" alt="Forest Hike" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="post-fallback" style="background: linear-gradient(135deg, #4ecdc4, #44a08d); color: white; display: none; align-items: center; justify-content: center; font-size: 24px; font-weight: bold;">🌲 Forest Hike</div>
+                    </div>
+                    
+                    <div class="post-actions">
+                        <div class="action-buttons">
+                            <button class="action-btn like-btn">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="action-btn">
+                                <i class="far fa-comment"></i>
+                            </button>
+                            <button class="action-btn">
+                                <i class="far fa-paper-plane"></i>
+                            </button>
+                        </div>
+                        <button class="action-btn bookmark-btn">
+                            <i class="far fa-bookmark"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="post-content">
+                        <div class="likes">
+                            <span class="likes-count">856 likes</span>
+                        </div>
+                        
+                        <div class="caption">
+                            <span class="username">mike_design</span>
+                            <span class="caption-text">Morning hike in the redwoods 🌲 #nature #hiking #california</span>
+                        </div>
+                        
+                        <div class="comments">
+                            <button class="view-comments">View all 12 comments</button>
+                            <div class="comment">
+                                <span class="username">john_travel</span>
+                                <span class="comment-text">Looks peaceful! 🥾</span>
+                            </div>
+                        </div>
+                        
+                        <div class="post-time">
+                            <span>4 HOURS AGO</span>
+                        </div>
+                    </div>
+                    
+                    <div class="add-comment">
+                        <input type="text" placeholder="Add a comment...">
+                        <button class="post-btn">Post</button>
+                    </div>
+                </article>
+
+                <!-- Post 3 -->
+                <article class="post">
+                    <div class="post-header">
+                        <div class="user-info">
+                            <img src="https://i.pravatar.cc/150?img=3" alt="Lisa" class="user-avatar" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="avatar-fallback" style="background: #45b7d1; color: white; display: none; align-items: center; justify-content: center; font-weight: bold; font-size: 12px;">LP</div>
+                            <div class="user-details">
+                                <span class="username">lisa_photo</span>
+                                <span class="location">Paris, France</span>
+                            </div>
+                        </div>
+                        <button class="more-btn">
+                            <i class="fas fa-ellipsis-h"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="post-image">
+                        <img src="https://picsum.photos/600/600?random=3" alt="Coffee Time" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="post-fallback" style="background: linear-gradient(135deg, #45b7d1, #96c93d); color: white; display: none; align-items: center; justify-content: center; font-size: 24px; font-weight: bold;">☕ Coffee Time</div>
+                    </div>
+                    
+                    <div class="post-actions">
+                        <div class="action-buttons">
+                            <button class="action-btn like-btn">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="action-btn">
+                                <i class="far fa-comment"></i>
+                            </button>
+                            <button class="action-btn">
+                                <i class="far fa-paper-plane"></i>
+                            </button>
+                        </div>
+                        <button class="action-btn bookmark-btn">
+                            <i class="far fa-bookmark"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="post-content">
+                        <div class="likes">
+                            <span class="likes-count">2,156 likes</span>
+                        </div>
+                        
+                        <div class="caption">
+                            <span class="username">lisa_photo</span>
+                            <span class="caption-text">Coffee and croissants in Montmartre ☕🥐 #paris #coffee #travel</span>
+                        </div>
+                        
+                        <div class="comments">
+                            <button class="view-comments">View all 45 comments</button>
+                            <div class="comment">
+                                <span class="username">sarah_j</span>
+                                <span class="comment-text">Jealous! 😍</span>
+                            </div>
+                            <div class="comment">
+                                <span class="username">mike_design</span>
+                                <span class="comment-text">Perfect morning! ☀️</span>
+                            </div>
+                        </div>
+                        
+                        <div class="post-time">
+                            <span>6 HOURS AGO</span>
+                        </div>
+                    </div>
+                    
+                    <div class="add-comment">
+                        <input type="text" placeholder="Add a comment...">
+                        <button class="post-btn">Post</button>
+                    </div>
+                </article>
+            </section>
+        </main>
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="user-profile">
+                <img src="https://i.pravatar.cc/150?img=4" alt="John" class="profile-avatar" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="avatar-fallback" style="background: #96ceb4; color: white; display: none; align-items: center; justify-content: center; font-weight: bold; font-size: 18px;">JT</div>
+                <div class="profile-info">
+                    <span class="profile-username">professor_x</span>
+                    <span class="profile-name">Professor X</span>
+                </div>
+                <button class="switch-btn">Switch</button>
+            </div>
+            
+            <div class="suggestions">
+                <div class="suggestions-header">
+                    <span class="suggestions-title">Suggestions For You</span>
+                    <button class="see-all-btn">See All</button>
+                </div>
+                
+                <div class="suggestion-item">
+                    <img src="https://i.pravatar.cc/150?img=5" alt="Travel Blogger" class="suggestion-avatar" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="avatar-fallback" style="background: #feca57; color: white; display: none; align-items: center; justify-content: center; font-weight: bold; font-size: 12px;">TB</div>
+                    <div class="suggestion-info">
+                        <span class="suggestion-username">travel_blogger</span>
+                        <span class="suggestion-followers">Followed by user123</span>
+                    </div>
+                    <button class="follow-btn">Follow</button>
+                </div>
+                
+                <div class="suggestion-item">
+                    <img src="https://i.pravatar.cc/150?img=6" alt="Food Lover" class="suggestion-avatar" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="avatar-fallback" style="background: #ff9ff3; color: white; display: none; align-items: center; justify-content: center; font-weight: bold; font-size: 12px;">FL</div>
+                    <div class="suggestion-info">
+                        <span class="suggestion-username">food_lover</span>
+                        <span class="suggestion-followers">Followed by mike_design</span>
+                    </div>
+                    <button class="follow-btn">Follow</button>
+                </div>
+                
+                <div class="suggestion-item">
+                    <img src="https://i.pravatar.cc/150?img=7" alt="Fitness Girl" class="suggestion-avatar" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="avatar-fallback" style="background: #54a0ff; color: white; display: none; align-items: center; justify-content: center; font-weight: bold; font-size: 12px;">FG</div>
+                    <div class="suggestion-info">
+                        <span class="suggestion-username">fitness_girl</span>
+                        <span class="suggestion-followers">New to Instagram</span>
+                    </div>
+                    <button class="follow-btn">Follow</button>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <a href="#">About</a>
+                <a href="#">Help</a>
+                <a href="#">Press</a>
+                <a href="#">API</a>
+                <a href="#">Jobs</a>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Locations</a>
+                <a href="#">Language</a>
+            </div>
+            
+            <div class="copyright">
+                <span>© 2025 INSTAGRAM CLONE</span>
+            </div>
+        </aside>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
